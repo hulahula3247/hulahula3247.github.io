@@ -29,8 +29,8 @@
 
   function acceptanceHTML(paper, inline = false) {
     if (!paper.acceptance) return "";
-    const { accepted, submitted } = paper.acceptance;
-    const rate = (100 * accepted / submitted).toFixed(1);
+    const { accepted, submitted, rate: providedRate } = paper.acceptance;
+    const rate = Number.isFinite(providedRate) ? String(providedRate) : (100 * accepted / submitted).toFixed(1);
     const tag = inline ? "span" : "p";
     return `<${tag} class="paper-acceptance">${escape(labels.acceptanceRate)} ${rate}%</${tag}>`;
   }

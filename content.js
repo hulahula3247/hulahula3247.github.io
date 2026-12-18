@@ -121,8 +121,8 @@ window.siteContent = {
       ],
       "venue": "ICLR",
       "venueFull": "International Conference on Learning Representations 2027",
-      "venueLabel": "Under review at ICLR 2027",
-      "status": "under-review",
+      "venueLabel": "ICLR 2027",
+      "status": "accepted",
       "image": "",
       "imageAlt": "",
       "description": "Training-free lazy shift and activation- and weight-aware rotation for sparse LLM inference.",
@@ -132,7 +132,9 @@ window.siteContent = {
       "pdf": "",
       "code": "https://github.com/hulahula3247/RoShift",
       "project": "",
-      "acceptance": null,
+      "acceptance": {
+        "rate": 24
+      },
       "bibtex": ""
     },
     {

@@ -4,7 +4,7 @@
   const papers = {
   "roshift-preprint": {
     "type": "제1저자",
-    "venueLabel": "ICLR 2027 (Under review)",
+    "venueLabel": "ICLR 2027",
     "description": "학습 없이 lazy shift와 activation 및 weight 정보를 함께 반영한 회전을 적용하여 LLM의 희소 추론을 가속하는 기법입니다.",
     "abstract": "RoShift는 추가 학습 없이 activation을 희소화에 적합한 표현으로 변환합니다. Lazy shift는 SiLU activation 분포의 중심을 0으로 옮기고, 보정 연산을 FFN 끝으로 미룹니다. Activation과 weight 정보를 함께 고려한 회전은 희소화로 인한 출력 오차를 줄입니다. Shift와 회전에 필요한 보정 연산을 융합하여 디코딩 속도를 높입니다."
   },
